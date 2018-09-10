@@ -5,6 +5,7 @@
 1.3. how to win it
 
 given that:
+
 2.1. the game going to be played is specified
 2.2. the player is able to do whatever is allowed in card games.
 2.3. the player is able to tell the AI:
