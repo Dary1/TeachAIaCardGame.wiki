@@ -12,3 +12,5 @@ given that:
   *  false plays by AI
   *  when the game ends
   *  who wins
+
+Using a neural network framework TensorFlow or cntk or...?
